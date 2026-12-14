@@ -134,13 +134,13 @@ Vibekilla built the Council so members could contribute ideas to his original ch
 
 ## Contributor License Agreement
 
-Before we can merge your pull request, you must sign the [Contributor License Agreement](CLA.md), which assigns copyright in your contributions to Bobina Council LLC. The CLA Assistant bot will comment on your pull request; sign by replying with:
+Before we can merge your pull request, you must sign the [Contributor License Agreement](CLA.md), which assigns or licenses copyright in your contributions to Kyle Allen Escue (owner of the projects; operated by Bobina Council LLC, a Michigan LLC wholly owned by him). The CLA Assistant bot will comment on your pull request; sign by replying with:
 
 > I have read the CLA Document and I hereby sign the CLA
 
 ## License
 
-Copyright (c) 2026 Bobina Council LLC. All rights reserved. The source is published for viewing only; no license is granted to use, copy, modify, fork, distribute or create derivative works without prior written permission from Bobina Council LLC. BOBINA® is a registered trademark of Bobina Council LLC (U.S. Reg. No. 8520243). Bobina Council™ is a trademark of Bobina Council LLC. Bobo® / Bobo the Bear® is a registered trademark of Market Crashers LLC. Bobo the Bear was created by Rekt_Tekashi. See [LICENSE](LICENSE), [NOTICE](NOTICE) and [TRADEMARKS.md](TRADEMARKS.md).
+Copyright (c) 2026 Bobina Council LLC. All rights reserved. The source is published for viewing only; no license is granted to use, copy, modify, fork, distribute or create derivative works without prior written permission from Bobina Council LLC. BOBINA® and Bobina Council™ are trademarks of Kyle Allen Escue, used under license by Bobina Council LLC, his operating company. BOBINA® is U.S. Reg. No. 8520243. Bobo® / Bobo the Bear® is a registered trademark of Market Crashers LLC. Bobo the Bear was created by Rekt_Tekashi. See [LICENSE](LICENSE), [NOTICE](NOTICE) and [TRADEMARKS.md](TRADEMARKS.md).
 
 ## Support the Bobina World Order
 
