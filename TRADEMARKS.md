@@ -4,7 +4,7 @@ BOBINA® and Bobina Council™ are trademarks of Kyle Allen Escue, used under li
 
 BOBINA® is U.S. Reg. No. 8520243 (serial 99644124, registered October 27, 2026, Class 9; [USPTO TSDR](https://tsdr.uspto.gov/statusview/sn99644124)). The marks were assigned to Kyle Allen Escue from Bobina Council LLC on December 13, 2026, and the assignment has been submitted for recordation.
 
-Bobina Council LLC, a Michigan LLC wholly owned by Kyle Allen Escue, operates the services under license from him and may grant licenses and consents with his permission.
+Bobina Council LLC, a Michigan LLC wholly owned by Kyle Allen Escue, holds a non-exclusive license from Kyle Allen Escue and may sublicense only with Kyle Allen Escue's written consent.
 
 ## All rights reserved
 
