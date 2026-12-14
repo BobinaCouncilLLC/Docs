@@ -140,10 +140,10 @@ Before we can merge your pull request, you must sign the [Contributor License Ag
 
 ## License
 
-Copyright (c) 2026 Kyle Allen Escue. All rights reserved. The source is published for viewing only; no license is granted to use, copy, modify, fork, distribute or create derivative works without prior written permission from Kyle Allen Escue or from Bobina Council LLC, his authorized licensee. BOBINA® and Bobina Council™ are trademarks of Kyle Allen Escue, used under license by Bobina Council LLC, his operating company. BOBINA® is U.S. Reg. No. 8520243. Bobo® / Bobo the Bear® is a registered trademark of Market Crashers LLC. Bobo the Bear was created by Rekt_Tekashi. See [LICENSE](LICENSE), [NOTICE](NOTICE) and [TRADEMARKS.md](TRADEMARKS.md).
+Copyright (c) 2026 Bobina Council LLC. All rights reserved. The source is published for viewing only; no license is granted to use, copy, modify, fork, distribute or create derivative works without prior written permission from Kyle Allen Escue or from Bobina Council LLC, his authorized licensee. BOBINA® and Bobina Council™ are trademarks of Kyle Allen Escue, used under license by Bobina Council LLC, his operating company. BOBINA® is U.S. Reg. No. 8520243. Bobo® / Bobo the Bear® is a registered trademark of Market Crashers LLC. Bobo the Bear was created by Rekt_Tekashi. See [LICENSE](LICENSE), [NOTICE](NOTICE) and [TRADEMARKS.md](TRADEMARKS.md).
 
 ## Support the Bobina World Order
 
 Holding $BOBINA helps fund development and future updates. You can also send support to the treasury at [treasury.bobina.eth](https://app.ens.domains/treasury.bobina.eth) or [bobina.sol](https://www.sns.id/domain/bobina). Support is voluntary and not tax-deductible. Nothing here is financial advice, and $BOBINA is not an investment.
 
-(c) 2026 Kyle Allen Escue. Bobo & Bobina World Order. 🐻💖
+(c) 2026 Bobina Council LLC. Bobo & Bobina World Order. 🐻💖

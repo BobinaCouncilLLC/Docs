@@ -8,7 +8,7 @@ Bobina Council LLC, a Michigan LLC wholly owned by Kyle Allen Escue, operates th
 
 ## All rights reserved
 
-The source code, the Bobina character, artwork, lore, names, logos and other brand assets are (c) Kyle Allen Escue, all rights reserved (see [LICENSE](LICENSE)). Bobo® / Bobo the Bear® is a registered trademark of Market Crashers LLC. Bobo the Bear was created by Rekt_Tekashi (https://bobothebear.io); neither Kyle Allen Escue nor Bobina Council LLC claims any rights to Bobo himself.
+The source code, the Bobina character, artwork, lore, names, logos and other brand assets are (c) Bobina Council LLC, all rights reserved (see [LICENSE](LICENSE)). Bobo® / Bobo the Bear® is a registered trademark of Market Crashers LLC. Bobo the Bear was created by Rekt_Tekashi (https://bobothebear.io); neither Kyle Allen Escue nor Bobina Council LLC claims any rights to Bobo himself.
 
 ## Asking for permission
 
