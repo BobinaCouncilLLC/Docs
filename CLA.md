@@ -1,6 +1,6 @@
 # Bobina Council Individual Contributor License Agreement
 
-Thank you for your interest in contributing to projects owned by Kyle Allen Escue ("Owner") and operated by Bobina Council LLC, a Michigan LLC wholly owned by Kyle Allen Escue ("Bobina Council LLC", "we" or "us"). This Individual Contributor License Agreement ("Agreement") sets out the terms under which you ("You") submit Contributions. By signing it as described in section 7, You accept these terms for all of Your past, present and future Contributions to any repository owned by the Owner and operated by Bobina Council LLC.
+Thank you for your interest in contributing to projects owned by Kyle Allen Escue ("Owner") and operated by Bobina Council LLC, a Michigan LLC wholly owned by Kyle Allen Escue ("we" or "us" refers to the Owner and Bobina Council LLC together). This Individual Contributor License Agreement ("Agreement") sets out the terms under which you ("You") submit Contributions. By signing it as described in section 7, You accept these terms for all of Your past, present and future Contributions to any repository owned by the Owner and operated by Bobina Council LLC.
 
 ## 1. Definitions
 
